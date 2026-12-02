@@ -1,8 +1,5 @@
 
 
-<p align="center">
-  <img src="./samurai-background.jpg" width="100%" alt="Samurai Background"/>
-</p>
 
 <h1 align="center">FEGGI ADRIAN </h1>
 
