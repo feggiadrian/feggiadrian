@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="./samurai-github-banner.gif" width="100%" alt="Samurai Background"/>
+</p>
 
 
 <h1 align="center">FEGGI ADRIAN </h1>
